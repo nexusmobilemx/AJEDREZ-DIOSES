@@ -1,0 +1,18 @@
+# ⚡ AJEDRÉZ DE LOS DIOSES
+
+Creado por André Balderas y su Papá.
+
+Un juego de ajedrez con poderes de los dioses griegos. Se abre en el navegador, sin instalar nada.
+
+## Cómo se juega
+- Juegas con las blancas contra la máquina (3 niveles) o en modo de 2 jugadores.
+- Los 4 dioses se reparten al azar, 2 para cada jugador, en cada partida:
+  - **Zeus** (alfiles): un rayo que rebota una vez en el borde y fulmina a las 2 primeras piezas enemigas.
+  - **Poseidón** (torres): un maremoto que hunde a todas las piezas enemigas de su fila.
+  - **Medusa** (dama): petrifica a la primera pieza enemiga de cada línea.
+  - **Hermes** (caballos): dos saltos de caballo seguidos en la misma jugada.
+- Los peones son siempre guerreros de **Hades**: renacen una vez si los capturan.
+- Los poderes no dan jaque ni dañan al rey; solo se gana con jaque mate.
+
+## Jugar
+Abre `index.html` en tu navegador (o la página de GitHub Pages de este repositorio).
