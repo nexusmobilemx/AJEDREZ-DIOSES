@@ -16,3 +16,8 @@ Un juego de ajedrez con poderes de los dioses griegos. Se abre en el navegador, 
 
 ## Jugar
 Abre `index.html` en tu navegador (o la página de GitHub Pages de este repositorio).
+
+## En el celular
+- En **vertical** el tablero ocupa todo el ancho de la pantalla y los controles quedan debajo.
+- En **horizontal** (recomendado) el tablero llena el alto de la pantalla y el panel queda a un lado. Hay un botón de **Pantalla completa**.
+- Los botones de poder sobre el tablero crecen para tocarlos con el dedo.
