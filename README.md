@@ -1,4 +1,12 @@
-# ⚡ AJEDRÉZ DE LOS DIOSES
+# Ajedrez: Dioses y Dr. Doom
+
+Al abrir la página se elige el juego. El botón «Inicio» regresa a la portada.
+
+## Dr. Doom
+- Cada bando recibe poderes al azar (Doom, Hechicero, Tanque, Máquina del tiempo) y los peones son Doombots que explotan.
+- Al lado de cada pieza se describe su poder.
+
+## ⚡ De los Dioses
 
 Creado por André Balderas y su Papá.
 

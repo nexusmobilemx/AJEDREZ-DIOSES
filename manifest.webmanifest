@@ -1,0 +1,17 @@
+{
+ "name": "Ajedrez: Dioses y Dr. Doom",
+ "short_name": "Ajedrez",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0f1220",
+ "theme_color": "#151a33",
+ "icons": [
+  {
+   "src": "icono.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
