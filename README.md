@@ -2,6 +2,12 @@
 
 Al abrir la página se elige el juego. El botón «Inicio» regresa a la portada.
 
+## Jugar en línea
+- Toca «En línea» en cualquiera de los dos juegos, crea la partida y comparte la liga o el código de 5 letras. El otro entra desde su celular o computadora y juega con las negras.
+- Los dos necesitan internet. Si alguien se desconecta o cierra la página, la partida sigue donde iba: en la portada aparece «Continuar».
+- En la revancha cambian de color. No hay reloj.
+- Las partidas se guardan en Supabase y se borran solas: a los 2 días si nadie entró y a los 30 días sin jugadas.
+
 ## Dr. Doom
 - Cada bando recibe poderes al azar (Doom, Hechicero, Tanque, Máquina del tiempo) y los peones son Doombots que explotan.
 - Al lado de cada pieza se describe su poder.
